@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "648259449791",
+    "project_id": "valiant-adviser-399410",
+    "storage_bucket": "valiant-adviser-399410.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648259449791:android:91fc6ff61c00363070670a",
+        "android_client_info": {
+          "package_name": "com.example.operasional_kantin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQn5xSSoQivIuRoaiyRiq9k5atoP09UdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
